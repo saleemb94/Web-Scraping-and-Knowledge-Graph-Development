@@ -1,0 +1,1211 @@
+@prefix ex: <http://example.com/PSUT_Onto/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:Abdallah_Bani_Khalid a ex:Staff ;
+    rdfs:label "Abdallah_Bani_Khalid" ;
+    ex:WorksIn ex:King_Abdullah_II_School_of_Engineering ;
+    ex:has_position1 "Lecturer" .
+
+ex:Abeer_Alhasan a ex:Staff ;
+    rdfs:label "Abeer_Alhasan" ;
+    ex:WorksIn ex:King_Hussein_School_of_Computing_Sciences ;
+    ex:has_position1 "Secretary of Software Engineering ; Data Science Departments" .
+
+ex:Ahmad_Awwad a ex:Staff ;
+    rdfs:label "Ahmad_Awwad" ;
+    ex:WorksIn ex:King_Hussein_School_of_Computing_Sciences ;
+    ex:has_position1 "Lab supervisor" .
+
+ex:Ala_Karzon a ex:Staff ;
+    rdfs:label "Ala_Karzon" ;
+    ex:WorksIn ex:King_Talal_School_of_Business_Technology ;
+    ex:has_position1 "Lab Supervisor" .
+
+ex:Anwar_Raqqad a ex:Staff ;
+    rdfs:label "Anwar_Raqqad" ;
+    ex:WorksIn ex:King_Hussein_School_of_Computing_Sciences ;
+    ex:has_position1 "Lab supervisor" .
+
+ex:Aseel_Sabri a ex:Staff ;
+    rdfs:label "Aseel_Sabri" ;
+    ex:WorksIn ex:King_Hussein_School_of_Computing_Sciences ;
+    ex:has_position1 "Lab Supervisor" .
+
+ex:Asma_Al-znaimat a ex:Staff ;
+    rdfs:label "Asma_Al-znaimat" ;
+    ex:WorksIn ex:King_Talal_School_of_Business_Technology ;
+    ex:has_position1 "Lecturer" .
+
+ex:Dareen_Al_Shalaout a ex:Staff ;
+    rdfs:label "Dareen_Al_Shalaout" ;
+    ex:WorksIn ex:King_Abdullah_II_School_of_Engineering ;
+    ex:has_position1 "Lecturer" .
+
+ex:Dr.Osama_Albaik a ex:Staff ;
+    rdfs:label "Dr.Osama_Albaik" ;
+    ex:WorksIn ex:King_Hussein_School_of_Computing_Sciences ;
+    ex:has_position1 "Assistant professor" ;
+    ex:has_position2 "Head of Software Engineering Department" .
+
+ex:Dr._Abdallah_Abu_Madi a ex:Staff ;
+    rdfs:label "Dr._Abdallah_Abu_Madi" ;
+    ex:WorksIn ex:King_Talal_School_of_Business_Technology ;
+    ex:has_position1 "Assistant professor" .
+
+ex:Dr._Abdelraheem_Abualbasal a ex:Staff ;
+    rdfs:label "Dr._Abdelraheem_Abualbasal" ;
+    ex:WorksIn ex:King_Talal_School_of_Business_Technology ;
+    ex:has_position1 "Associate professor" .
+
+ex:Dr._Abdullah_Al-Refai a ex:Staff ;
+    rdfs:label "Dr._Abdullah_Al-Refai" ;
+    ex:WorksIn ex:King_Hussein_School_of_Computing_Sciences ;
+    ex:has_position1 "Assistant professor" .
+
+ex:Dr._Abdullah_Aref a ex:Staff ;
+    rdfs:label "Dr._Abdullah_Aref" ;
+    ex:WorksIn ex:King_Hussein_School_of_Computing_Sciences ;
+    ex:has_position1 "Associate professor" .
+
+ex:Dr._Abeer_Jaradat a ex:Staff ;
+    rdfs:label "Dr._Abeer_Jaradat" ;
+    ex:WorksIn ex:King_Abdullah_II_School_of_Engineering ;
+    ex:has_position1 "Assistant Professor" .
+
+ex:Dr._Adiy_Tweissi a ex:Staff ;
+    rdfs:label "Dr._Adiy_Tweissi" ;
+    ex:WorksIn ex:King_Talal_School_of_Business_Technology ;
+    ex:has_position1 "Associate professor" ;
+    ex:has_position2 "Dean of King Talal School of Business Technology" .
+
+ex:Dr._Ahmad_Abushakra a ex:Staff ;
+    rdfs:label "Dr._Ahmad_Abushakra" ;
+    ex:WorksIn ex:King_Talal_School_of_Business_Technology ;
+    ex:has_position1 "Associate professor" .
+
+ex:Dr._Ahmad_Al-Tarawneh a ex:Staff ;
+    rdfs:label "Dr._Ahmad_Al-Tarawneh" ;
+    ex:WorksIn ex:King_Talal_School_of_Business_Technology ;
+    ex:has_position1 "Assistant professor" .
+
+ex:Dr._Ahmad_Alnsour a ex:Staff ;
+    rdfs:label "Dr._Ahmad_Alnsour" ;
+    ex:WorksIn ex:King_Talal_School_of_Business_Technology ;
+    ex:has_position1 "Assistant professor" ;
+    ex:has_position2 "Director of Human Resources" .
+
+ex:Dr._Ahmad_Altamimi a ex:Staff ;
+    rdfs:label "Dr._Ahmad_Altamimi" ;
+    ex:WorksIn ex:King_Hussein_School_of_Computing_Sciences ;
+    ex:has_position1 "Associate professor" ;
+    ex:has_position2 "Dean of King Hussein School of Computing Sciences" .
+
+ex:Dr._Ahmad_Alzghoul a ex:Staff ;
+    rdfs:label "Dr._Ahmad_Alzghoul" ;
+    ex:WorksIn ex:King_Hussein_School_of_Computing_Sciences ;
+    ex:has_position1 "Associate professor" ;
+    ex:has_position2 "Dean Assistant" .
+
+ex:Dr._Alhakem_Masoud a ex:Staff ;
+    rdfs:label "Dr._Alhakem_Masoud" ;
+    ex:WorksIn ex:King_Hussein_School_of_Computing_Sciences ;
+    ex:has_position1 "Assistant professor" .
+
+ex:Dr._Amer_Badran a ex:Staff ;
+    rdfs:label "Dr._Amer_Badran" ;
+    ex:WorksIn ex:King_Talal_School_of_Business_Technology ;
+    ex:has_position1 "Lecturer" .
+
+ex:Dr._Ammar_Abdo a ex:Staff ;
+    rdfs:label "Dr._Ammar_Abdo" ;
+    ex:WorksIn ex:King_Abdullah_II_School_of_Engineering ;
+    ex:has_position1 "Assistant Professor" ;
+    ex:has_position2 "Head of Electrical Engineering Department" .
+
+ex:Dr._Ammar_Elhassan a ex:Staff ;
+    rdfs:label "Dr._Ammar_Elhassan" ;
+    ex:WorksIn ex:King_Hussein_School_of_Computing_Sciences ;
+    ex:has_position1 "Associate Professor" .
+
+ex:Dr._Ammar_Odeh a ex:Staff ;
+    rdfs:label "Dr._Ammar_Odeh" ;
+    ex:WorksIn ex:King_Hussein_School_of_Computing_Sciences ;
+    ex:has_position1 "Associate professor" ;
+    ex:has_position2 "Director -Consultation and Training Center" .
+
+ex:Dr._Ammar_Qasaimeh a ex:Staff ;
+    rdfs:label "Dr._Ammar_Qasaimeh" ;
+    ex:WorksIn ex:King_Talal_School_of_Business_Technology ;
+    ex:has_position1 "Assistant professor" ;
+    ex:has_position2 "Coordinator of the Master's Program in E-Marketing and Social Media" .
+
+ex:Dr._Amro_Al-Madadha a ex:Staff ;
+    rdfs:label "Dr._Amro_Al-Madadha" ;
+    ex:WorksIn ex:King_Talal_School_of_Business_Technology ;
+    ex:has_position1 "Associate professor" ;
+    ex:has_position2 "Director of Media and Social Media Office" .
+
+ex:Dr._Anan_Srouji a ex:Staff ;
+    rdfs:label "Dr._Anan_Srouji" ;
+    ex:WorksIn ex:King_Talal_School_of_Business_Technology ;
+    ex:has_position1 "Associate professor" ;
+    ex:has_position2 "Head of Accounting Department" .
+
+ex:Dr._Aseel_Abu_Ajamieh a ex:Staff ;
+    rdfs:label "Dr._Aseel_Abu_Ajamieh" ;
+    ex:WorksIn ex:King_Talal_School_of_Business_Technology ;
+    ex:has_position1 "Coordinator of the Master's Program in Business Entrepreneurship" ;
+    ex:has_position2 "Head of Business Administration Department" .
+
+ex:Dr._Awos_Kanan a ex:Staff ;
+    rdfs:label "Dr._Awos_Kanan" ;
+    ex:WorksIn ex:King_Abdullah_II_School_of_Engineering ;
+    ex:has_position1 "Associate professor" ;
+    ex:has_position2 "Head of Computer Engineering Department" .
+
+ex:Dr._Baha_A._khasawneh a ex:Staff ;
+    rdfs:label "Dr._Baha_A._khasawneh" ;
+    ex:WorksIn ex:King_Hussein_School_of_Computing_Sciences ;
+    ex:has_position1 "Associate professor" .
+
+ex:Dr._Bilal_Hamoud a ex:Staff ;
+    rdfs:label "Dr._Bilal_Hamoud" ;
+    ex:WorksIn ex:King_Talal_School_of_Business_Technology ;
+    ex:has_position1 "Coordinator of the Master's Program in EMBA" ;
+    ex:has_position2 "Assistant Dean" .
+
+ex:Dr._Bushra_Alhijawi a ex:Staff ;
+    rdfs:label "Dr._Bushra_Alhijawi" ;
+    ex:WorksIn ex:King_Hussein_School_of_Computing_Sciences ;
+    ex:has_position1 "Associate professor" .
+
+ex:Dr._Dalia_Al-Eisawi a ex:Staff ;
+    rdfs:label "Dr._Dalia_Al-Eisawi" ;
+    ex:WorksIn ex:King_Talal_School_of_Business_Technology ;
+    ex:has_position1 "Coordinator, Master of Science in Technology Policy and Management Program" ;
+    ex:has_position2 "Head of Business information Technology Department" .
+
+ex:Dr._Dhia_Qasim a ex:Staff ;
+    rdfs:label "Dr._Dhia_Qasim" ;
+    ex:WorksIn ex:King_Talal_School_of_Business_Technology ;
+    ex:has_position1 "Assistant professor" .
+
+ex:Dr._Enas_Abulibdeh a ex:Staff ;
+    rdfs:label "Dr._Enas_Abulibdeh" ;
+    ex:WorksIn ex:King_Abdullah_II_School_of_Engineering ;
+    ex:has_position1 "Assistant Professor" .
+
+ex:Dr._Fandi_Omeish a ex:Staff ;
+    rdfs:label "Dr._Fandi_Omeish" ;
+    ex:WorksIn ex:King_Talal_School_of_Business_Technology ;
+    ex:has_position1 "Assistant professor" ;
+    ex:has_position2 "Head of E-marketing and Social Media Department" .
+
+ex:Dr._Fares_El-Faouri a ex:Staff ;
+    rdfs:label "Dr._Fares_El-Faouri" ;
+    ex:WorksIn ex:King_Abdullah_II_School_of_Engineering ;
+    ex:has_position1 "Assistant Professor" .
+
+ex:Dr._Firas_Alghanim a ex:Staff ;
+    rdfs:label "Dr._Firas_Alghanim" ;
+    ex:WorksIn ex:King_Hussein_School_of_Computing_Sciences ;
+    ex:has_position1 "Associate professor" .
+
+ex:Dr._George_Sammour a ex:Staff ;
+    rdfs:label "Dr._George_Sammour" ;
+    ex:WorksIn ex:King_Talal_School_of_Business_Technology ;
+    ex:has_position1 "Associate professor" .
+
+ex:Dr._Haitham_AL-ani a ex:Staff ;
+    rdfs:label "Dr._Haitham_AL-ani" ;
+    ex:WorksIn ex:King_Abdullah_II_School_of_Engineering ;
+    ex:has_position1 "Associate Professor" .
+
+ex:Dr._Hani_Al_Abdallat a ex:Staff ;
+    rdfs:label "Dr._Hani_Al_Abdallat" ;
+    ex:WorksIn ex:King_Talal_School_of_Business_Technology ;
+    ex:has_position1 "Assistant professor" .
+
+ex:Dr._Hazem_Qattous a ex:Staff ;
+    rdfs:label "Dr._Hazem_Qattous" ;
+    ex:WorksIn ex:King_Hussein_School_of_Computing_Sciences ;
+    ex:has_position1 "Assistant to the President" ;
+    ex:has_position2 "Associate professor" .
+
+ex:Dr._Heba_Abdel-Nabi a ex:Staff ;
+    rdfs:label "Dr._Heba_Abdel-Nabi" ;
+    ex:WorksIn ex:King_Abdullah_II_School_of_Engineering ;
+    ex:has_position1 "Assistant Professor" .
+
+ex:Dr._Ibrahim_Abuishmais a ex:Staff ;
+    rdfs:label "Dr._Ibrahim_Abuishmais" ;
+    ex:WorksIn ex:King_Abdullah_II_School_of_Engineering ;
+    ex:has_position1 "Associate professor" ;
+    ex:has_position2 "Dean Assistant" .
+
+ex:Dr._Ibrahim_Albluwi a ex:Staff ;
+    rdfs:label "Dr._Ibrahim_Albluwi" ;
+    ex:WorksIn ex:King_Hussein_School_of_Computing_Sciences ;
+    ex:has_position1 "Associate Professor" .
+
+ex:Dr._Khleef_Alkhawaldeh a ex:Staff ;
+    rdfs:label "Dr._Khleef_Alkhawaldeh" ;
+    ex:WorksIn ex:King_Talal_School_of_Business_Technology ;
+    ex:has_position1 "Associate professor" .
+
+ex:Dr._Luae_Al-Tarawneh a ex:Staff ;
+    rdfs:label "Dr._Luae_Al-Tarawneh" ;
+    ex:WorksIn ex:King_Abdullah_II_School_of_Engineering ;
+    ex:has_position1 "Associate professor" ;
+    ex:has_position2 "Head of Communications Engineering Department" .
+
+ex:Dr._Maisa_Khader a ex:Staff ;
+    rdfs:label "Dr._Maisa_Khader" ;
+    ex:WorksIn ex:King_Abdullah_II_School_of_Engineering ;
+    ex:has_position1 "Associate professor" .
+
+ex:Dr._Majd_Batarseh a ex:Staff ;
+    rdfs:label "Dr._Majd_Batarseh" ;
+    ex:WorksIn ex:King_Abdullah_II_School_of_Engineering ;
+    ex:has_position1 "Associate professor" .
+
+ex:Dr._Majdi_Rawashdeh a ex:Staff ;
+    rdfs:label "Dr._Majdi_Rawashdeh" ;
+    ex:WorksIn ex:King_Talal_School_of_Business_Technology ;
+    ex:has_position1 "Associate professor" .
+
+ex:Dr._Manaf_Gharaibeh a ex:Staff ;
+    rdfs:label "Dr._Manaf_Gharaibeh" ;
+    ex:WorksIn ex:King_Hussein_School_of_Computing_Sciences ;
+    ex:has_position1 "Assistant professor" .
+
+ex:Dr._Mohammad_AL-Omari a ex:Staff ;
+    rdfs:label "Dr._Mohammad_AL-Omari" ;
+    ex:WorksIn ex:King_Talal_School_of_Business_Technology ;
+    ex:has_position1 "Associate professor" ;
+    ex:has_position2 "Director of eLearning Center" .
+
+ex:Dr._Mohammad_Ababneh a ex:Staff ;
+    rdfs:label "Dr._Mohammad_Ababneh" ;
+    ex:WorksIn ex:King_Hussein_School_of_Computing_Sciences ;
+    ex:has_position1 "Associate professor" .
+
+ex:Dr._Mohammad_Abdel-Majeed a ex:Staff ;
+    rdfs:label "Dr._Mohammad_Abdel-Majeed" ;
+    ex:WorksIn ex:King_Abdullah_II_School_of_Engineering ;
+    ex:has_position1 "Associate professor" .
+
+ex:Dr._Mohammad_Abu_Snober a ex:Staff ;
+    rdfs:label "Dr._Mohammad_Abu_Snober" ;
+    ex:WorksIn ex:King_Hussein_School_of_Computing_Sciences ;
+    ex:has_position1 "Assistant professor" .
+
+ex:Dr._Mohammad_Aljaafreh a ex:Staff ;
+    rdfs:label "Dr._Mohammad_Aljaafreh" ;
+    ex:WorksIn ex:King_Abdullah_II_School_of_Engineering ;
+    ex:has_position1 "Assistant Professor" .
+
+ex:Dr._Mohammad_Alrousan a ex:Staff ;
+    rdfs:label "Dr._Mohammad_Alrousan" ;
+    ex:WorksIn ex:King_Talal_School_of_Business_Technology ;
+    ex:has_position1 "Associate professor" .
+
+ex:Dr._Mohammad_Sumadi a ex:Staff ;
+    rdfs:label "Dr._Mohammad_Sumadi" ;
+    ex:WorksIn ex:King_Talal_School_of_Business_Technology ;
+    ex:has_position1 "Associate professor" .
+
+ex:Dr._Mohammd_Abuhashesh a ex:Staff ;
+    rdfs:label "Dr._Mohammd_Abuhashesh" ;
+    ex:WorksIn ex:King_Talal_School_of_Business_Technology ;
+    ex:has_position1 "Associate professor" .
+
+ex:Dr._Mohammed_A._Al-zoube a ex:Staff ;
+    rdfs:label "Dr._Mohammed_A._Al-zoube" ;
+    ex:WorksIn ex:King_Hussein_School_of_Computing_Sciences ;
+    ex:has_position1 "Associate professor" .
+
+ex:Dr._Mohanned_M._Al-Arabiat a ex:Staff ;
+    rdfs:label "Dr._Mohanned_M._Al-Arabiat" ;
+    ex:WorksIn ex:King_Talal_School_of_Business_Technology ;
+    ex:has_position1 "Assistant professor" .
+
+<http://example.com/PSUT_Onto/Dr._Moh’d_AL-Shboul> a ex:Staff ;
+    rdfs:label "Dr._Moh’d_AL-Shboul" ;
+    ex:WorksIn ex:King_Talal_School_of_Business_Technology ;
+    ex:has_position1 "Associate professor" .
+
+ex:Dr._Muawya_Al-Dalaien a ex:Staff ;
+    rdfs:label "Dr._Muawya_Al-Dalaien" ;
+    ex:WorksIn ex:King_Hussein_School_of_Computing_Sciences ;
+    ex:has_position1 "Assistant professor" .
+
+ex:Dr._Muhanna_Muhanna a ex:Staff ;
+    rdfs:label "Dr._Muhanna_Muhanna" ;
+    ex:WorksIn ex:King_Hussein_School_of_Computing_Sciences ;
+    ex:has_position1 "Associate professor" ;
+    ex:has_position2 "Dean of Admissions and Registration" .
+
+ex:Dr._Muhannad_Atmeh a ex:Staff ;
+    rdfs:label "Dr._Muhannad_Atmeh" ;
+    ex:WorksIn ex:King_Talal_School_of_Business_Technology ;
+    ex:has_position1 "Associate professor" ;
+    ex:has_position2 "Coordinator of the Master's Program in Financial Technology and Accounting Analytics" .
+
+ex:Dr._Nada_Ghesh a ex:Staff ;
+    rdfs:label "Dr._Nada_Ghesh" ;
+    ex:WorksIn ex:King_Talal_School_of_Business_Technology ;
+    ex:has_position1 "Assistant professor" .
+
+ex:Dr._Nailah_Al-Madi a ex:Staff ;
+    rdfs:label "Dr._Nailah_Al-Madi" ;
+    ex:WorksIn ex:King_Hussein_School_of_Computing_Sciences ;
+    ex:has_position1 "Associate professor" .
+
+ex:Dr._Najib_Shrydeh a ex:Staff ;
+    rdfs:label "Dr._Najib_Shrydeh" ;
+    ex:WorksIn ex:King_Talal_School_of_Business_Technology ;
+    ex:has_position1 "Associate professor" .
+
+ex:Dr._Nour_Damer a ex:Staff ;
+    rdfs:label "Dr._Nour_Damer" ;
+    ex:WorksIn ex:King_Talal_School_of_Business_Technology ;
+    ex:has_position1 "Assistant professor" .
+
+ex:Dr._Ola_Alhadeed a ex:Staff ;
+    rdfs:label "Dr._Ola_Alhadeed" ;
+    ex:WorksIn ex:King_Talal_School_of_Business_Technology ;
+    ex:has_position1 "Assistant professor" ;
+    ex:has_position2 "Coordinator of the Office of Sustainable Development" .
+
+ex:Dr._Omar_Alqawasmeh a ex:Staff ;
+    rdfs:label "Dr._Omar_Alqawasmeh" ;
+    ex:WorksIn ex:King_Hussein_School_of_Computing_Sciences ;
+    ex:has_position1 "Assistant Professor" ;
+    ex:has_position2 "Director - External Relations" .
+
+ex:Dr._Osama_Abdel_Hay a ex:Staff ;
+    rdfs:label "Dr._Osama_Abdel_Hay" ;
+    ex:WorksIn ex:King_Hussein_School_of_Computing_Sciences ;
+    ex:has_position1 "Assistant professor" .
+
+ex:Dr._Osama_Abu-Sharkh a ex:Staff ;
+    rdfs:label "Dr._Osama_Abu-Sharkh" ;
+    ex:WorksIn ex:King_Abdullah_II_School_of_Engineering ;
+    ex:has_position1 "Associate professor" ;
+    ex:has_position2 "Dean of King Abdullah II School of Engineering" .
+
+ex:Dr._Osama_Al-Haj_Hassan a ex:Staff ;
+    rdfs:label "Dr._Osama_Al-Haj_Hassan" ;
+    ex:WorksIn ex:King_Hussein_School_of_Computing_Sciences ;
+    ex:has_position1 "Associate professor" .
+
+ex:Dr._Qusay_Salem a ex:Staff ;
+    rdfs:label "Dr._Qusay_Salem" ;
+    ex:WorksIn ex:King_Abdullah_II_School_of_Engineering ;
+    ex:has_position1 "Associate professor" .
+
+ex:Dr._Raad_Al-Qassas a ex:Staff ;
+    rdfs:label "Dr._Raad_Al-Qassas" ;
+    ex:WorksIn ex:King_Hussein_School_of_Computing_Sciences ;
+    ex:has_position1 "Associate professor" ;
+    ex:has_position2 "Head of Cyber Security Department" .
+
+ex:Dr._Raed_Wishah a ex:Staff ;
+    rdfs:label "Dr._Raed_Wishah" ;
+    ex:WorksIn ex:King_Talal_School_of_Business_Technology ;
+    ex:has_position1 "Associate professor" .
+
+ex:Dr._Rafat_Aljarrah a ex:Staff ;
+    rdfs:label "Dr._Rafat_Aljarrah" ;
+    ex:WorksIn ex:King_Abdullah_II_School_of_Engineering ;
+    ex:has_position1 "Associate professor" .
+
+ex:Dr._Ragdah_Hraiz a ex:Staff ;
+    rdfs:label "Dr._Ragdah_Hraiz" ;
+    ex:WorksIn ex:King_Hussein_School_of_Computing_Sciences ;
+    ex:has_position1 "Assistant professor" .
+
+ex:Dr._Rajaa_Alqudah a ex:Staff ;
+    rdfs:label "Dr._Rajaa_Alqudah" ;
+    ex:WorksIn ex:King_Abdullah_II_School_of_Engineering ;
+    ex:has_position1 "Associate professor" .
+
+ex:Dr._Rami_Alzebdieh a ex:Staff ;
+    rdfs:label "Dr._Rami_Alzebdieh" ;
+    ex:WorksIn ex:King_Talal_School_of_Business_Technology ;
+    ex:has_position1 "Assistant professor" ;
+    ex:has_position2 "Vice Dean" .
+
+ex:Dr._Rami_Ibrahim a ex:Staff ;
+    rdfs:label "Dr._Rami_Ibrahim" ;
+    ex:WorksIn ex:King_Talal_School_of_Business_Technology ;
+    ex:has_position1 "Assistant professor" .
+
+ex:Dr._Rami_Wahsheh a ex:Staff ;
+    rdfs:label "Dr._Rami_Wahsheh" ;
+    ex:WorksIn ex:King_Abdullah_II_School_of_Engineering ;
+    ex:has_position1 "Associate professor" .
+
+ex:Dr._Ramzy_Radaideh a ex:Staff ;
+    rdfs:label "Dr._Ramzy_Radaideh" ;
+    ex:WorksIn ex:King_Talal_School_of_Business_Technology ;
+    ex:has_position1 "Dean of Student  Affairs Deanship" .
+
+ex:Dr._Rasha_Alghazzawi a ex:Staff ;
+    rdfs:label "Dr._Rasha_Alghazzawi" ;
+    ex:WorksIn ex:King_Talal_School_of_Business_Technology ;
+    ex:has_position1 "Associate professor" .
+
+ex:Dr._Sahar_AlEid a ex:Staff ;
+    rdfs:label "Dr._Sahar_AlEid" ;
+    ex:WorksIn ex:King_Abdullah_II_School_of_Engineering ;
+    ex:has_position1 "Lecturer" .
+
+ex:Dr._Salem_Alhababsah a ex:Staff ;
+    rdfs:label "Dr._Salem_Alhababsah" ;
+    ex:WorksIn ex:King_Talal_School_of_Business_Technology ;
+    ex:has_position1 "Associate Professor" .
+
+ex:Dr._Samer_Elkababji a ex:Staff ;
+    rdfs:label "Dr._Samer_Elkababji" ;
+    ex:WorksIn ex:King_Hussein_School_of_Computing_Sciences ;
+    ex:has_position1 "Assistant Professor" .
+
+ex:Dr._Samer_Sawalha a ex:Staff ;
+    rdfs:label "Dr._Samer_Sawalha" ;
+    ex:WorksIn ex:King_Hussein_School_of_Computing_Sciences ;
+    ex:has_position1 "Assistant professor" .
+
+ex:Dr._Sara_Tedmori a ex:Staff ;
+    rdfs:label "Dr._Sara_Tedmori" ;
+    ex:WorksIn ex:King_Hussein_School_of_Computing_Sciences ;
+    ex:has_position1 "Associate professor" .
+
+ex:Dr._Serin_Atiani a ex:Staff ;
+    rdfs:label "Dr._Serin_Atiani" ;
+    ex:WorksIn ex:King_Hussein_School_of_Computing_Sciences ;
+    ex:has_position1 "Assistant professor" .
+
+ex:Dr._Shereen_Jadallah a ex:Staff ;
+    rdfs:label "Dr._Shereen_Jadallah" ;
+    ex:WorksIn ex:King_Talal_School_of_Business_Technology ;
+    ex:has_position1 "Assistant professor" ;
+    ex:has_position2 "Head of Coordination Unit for service courses" .
+
+ex:Dr._Sufyan_Almajali a ex:Staff ;
+    rdfs:label "Dr._Sufyan_Almajali" ;
+    ex:WorksIn ex:King_Hussein_School_of_Computing_Sciences ;
+    ex:has_position1 "Associate professor" .
+
+ex:Dr._Suleiman_Mohammad a ex:Staff ;
+    rdfs:label "Dr._Suleiman_Mohammad" ;
+    ex:WorksIn ex:King_Talal_School_of_Business_Technology ;
+    ex:has_position1 "Associate professor" .
+
+ex:Dr._Tariq_Bdair a ex:Staff ;
+    rdfs:label "Dr._Tariq_Bdair" ;
+    ex:WorksIn ex:King_Hussein_School_of_Computing_Sciences ;
+    ex:has_position1 "Assistant professor" ;
+    ex:has_position2 "Dean Assistant" .
+
+ex:Dr._Wael_Etaiwi a ex:Staff ;
+    rdfs:label "Dr._Wael_Etaiwi" ;
+    ex:WorksIn ex:King_Talal_School_of_Business_Technology ;
+    ex:has_position1 "Assistant professor" ;
+    ex:has_position2 "Director-Quality Assurance and Accreditation Center" .
+
+ex:Dr._Yahya_Al-Khatatbeh a ex:Staff ;
+    rdfs:label "Dr._Yahya_Al-Khatatbeh" ;
+    ex:WorksIn ex:King_Abdullah_II_School_of_Engineering ;
+    ex:has_position1 "Associate professor" .
+
+ex:Dr._Yaser_Saleh a ex:Staff ;
+    rdfs:label "Dr._Yaser_Saleh" ;
+    ex:WorksIn ex:King_Hussein_School_of_Computing_Sciences ;
+    ex:has_position1 "Associate professor" ;
+    ex:has_position2 "Head of Computer graphics and Animation Department" .
+
+ex:Dr._Yazan_Al-Rawashdeh a ex:Staff ;
+    rdfs:label "Dr._Yazan_Al-Rawashdeh" ;
+    ex:WorksIn ex:King_Abdullah_II_School_of_Engineering ;
+    ex:has_position1 "Assistant Professor" .
+
+ex:Dr._Zaid_Haymoor a ex:Staff ;
+    rdfs:label "Dr._Zaid_Haymoor" ;
+    ex:WorksIn ex:King_Abdullah_II_School_of_Engineering ;
+    ex:has_position1 "Lecturer" .
+
+ex:Dr._Zainah_Qasem a ex:Staff ;
+    rdfs:label "Dr._Zainah_Qasem" ;
+    ex:WorksIn ex:King_Talal_School_of_Business_Technology ;
+    ex:has_position1 "Associate professor" .
+
+ex:Eng._Ahmad_Al-Zaghameem a ex:Staff ;
+    rdfs:label "Eng._Ahmad_Al-Zaghameem" ;
+    ex:WorksIn ex:King_Abdullah_II_School_of_Engineering ;
+    ex:has_position1 "Lab Supervisor" .
+
+ex:Eng._Ashraf_Nashwan a ex:Staff ;
+    rdfs:label "Eng._Ashraf_Nashwan" ;
+    ex:WorksIn ex:King_Abdullah_II_School_of_Engineering ;
+    ex:has_position1 "Lab Supervisor" .
+
+ex:Eng._Ashraf_Sabha a ex:Staff ;
+    rdfs:label "Eng._Ashraf_Sabha" ;
+    ex:WorksIn ex:King_Abdullah_II_School_of_Engineering ;
+    ex:has_position1 "PSUT Cisco ASC/ICT Coordinator management." ;
+    ex:has_position2 "Senior specialist in Resource and Laboratory" .
+
+ex:Eng._Ayman_Ghamoh a ex:Staff ;
+    rdfs:label "Eng._Ayman_Ghamoh" ;
+    ex:WorksIn ex:King_Abdullah_II_School_of_Engineering ;
+    ex:has_position1 "Lecturer" .
+
+ex:Eng._Fadia_El_issa a ex:Staff ;
+    rdfs:label "Eng._Fadia_El_issa" ;
+    ex:WorksIn ex:King_Abdullah_II_School_of_Engineering ;
+    ex:has_position1 "Lecturer" .
+
+ex:Eng._Farah_Abudabaseh a ex:Staff ;
+    rdfs:label "Eng._Farah_Abudabaseh" ;
+    ex:WorksIn ex:King_Abdullah_II_School_of_Engineering ;
+    ex:has_position1 "Lecturer" .
+
+ex:Eng._Feras_Diab a ex:Staff ;
+    rdfs:label "Eng._Feras_Diab" ;
+    ex:WorksIn ex:King_Abdullah_II_School_of_Engineering ;
+    ex:has_position1 "Industry – Affiliated Teaching Fellow" .
+
+ex:Eng._Ghayda_AlHyasat a ex:Staff ;
+    rdfs:label "Eng._Ghayda_AlHyasat" ;
+    ex:WorksIn ex:King_Talal_School_of_Business_Technology ;
+    ex:has_position1 "Lecturer" .
+
+ex:Eng._Hamzeh_Alfaqeeh a ex:Staff ;
+    rdfs:label "Eng._Hamzeh_Alfaqeeh" ;
+    ex:WorksIn ex:King_Abdullah_II_School_of_Engineering ;
+    ex:has_position1 "Industry – Affiliated Teaching Fellow" .
+
+ex:Eng._Hazem_Marar a ex:Staff ;
+    rdfs:label "Eng._Hazem_Marar" ;
+    ex:WorksIn ex:King_Abdullah_II_School_of_Engineering ;
+    ex:has_position1 "Lecturer" .
+
+ex:Eng._Jumana_Abu_Hamad a ex:Staff ;
+    rdfs:label "Eng._Jumana_Abu_Hamad" ;
+    ex:WorksIn ex:King_Abdullah_II_School_of_Engineering ;
+    ex:has_position1 "Lab Supervisor" .
+
+ex:Eng._Mahmoud_Suliman a ex:Staff ;
+    rdfs:label "Eng._Mahmoud_Suliman" ;
+    ex:WorksIn ex:King_Abdullah_II_School_of_Engineering ;
+    ex:has_position1 "Lab Supervisor" .
+
+ex:Eng._Munther_Zabin a ex:Staff ;
+    rdfs:label "Eng._Munther_Zabin" ;
+    ex:WorksIn ex:King_Abdullah_II_School_of_Engineering ;
+    ex:has_position1 "Lab Supervisor" .
+
+ex:Eng._Neda_Al_Daher a ex:Staff ;
+    rdfs:label "Eng._Neda_Al_Daher" ;
+    ex:WorksIn ex:King_Abdullah_II_School_of_Engineering ;
+    ex:has_position1 "Senior Specialist in Academic Quality Assurance and Development." .
+
+ex:Eng._Nour_Kattawi a ex:Staff ;
+    rdfs:label "Eng._Nour_Kattawi" ;
+    ex:WorksIn ex:King_Abdullah_II_School_of_Engineering ;
+    ex:has_position1 "Lecturer" .
+
+ex:Eng._Osama_Al-Mrayat a ex:Staff ;
+    rdfs:label "Eng._Osama_Al-Mrayat" ;
+    ex:WorksIn ex:King_Abdullah_II_School_of_Engineering ;
+    ex:has_position1 "Lab Supervisor" .
+
+ex:Eng._Raghad_Alharasis a ex:Staff ;
+    rdfs:label "Eng._Raghad_Alharasis" ;
+    ex:WorksIn ex:King_Abdullah_II_School_of_Engineering ;
+    ex:has_position1 "Lab Supervisor" .
+
+ex:Eng._Rami_Eleiwa a ex:Staff ;
+    rdfs:label "Eng._Rami_Eleiwa" ;
+    ex:WorksIn ex:King_Abdullah_II_School_of_Engineering ;
+    ex:has_position1 "Lab Supervisor" .
+
+ex:Eng._Saad_Al-Zoubi a ex:Staff ;
+    rdfs:label "Eng._Saad_Al-Zoubi" ;
+    ex:WorksIn ex:King_Abdullah_II_School_of_Engineering ;
+    ex:has_position1 "Lab Supervisor" .
+
+ex:Eng._Saif_Al-Sardia a ex:Staff ;
+    rdfs:label "Eng._Saif_Al-Sardia" ;
+    ex:WorksIn ex:King_Abdullah_II_School_of_Engineering ;
+    ex:has_position1 "Lab Supervisor" .
+
+ex:Eng._Salahaldeen_Al_Zoubi a ex:Staff ;
+    rdfs:label "Eng._Salahaldeen_Al_Zoubi" ;
+    ex:WorksIn ex:King_Abdullah_II_School_of_Engineering ;
+    ex:has_position1 "Lab Supervisor" .
+
+ex:Eng._Sumaya_AbuZaytoon a ex:Staff ;
+    rdfs:label "Eng._Sumaya_AbuZaytoon" ;
+    ex:WorksIn ex:King_Abdullah_II_School_of_Engineering ;
+    ex:has_position1 "Lab Supervisor" .
+
+ex:Farah_Alshraiedeh a ex:Staff ;
+    rdfs:label "Farah_Alshraiedeh" ;
+    ex:WorksIn ex:King_Talal_School_of_Business_Technology ;
+    ex:has_position1 "Lecturer" .
+
+ex:Fatimah_Bsharat a ex:Staff ;
+    rdfs:label "Fatimah_Bsharat" ;
+    ex:WorksIn ex:King_Talal_School_of_Business_Technology ;
+    ex:has_position1 "Secretary E-Marketing Department" .
+
+ex:Ghadeer_Abu_Lail a ex:Staff ;
+    rdfs:label "Ghadeer_Abu_Lail" ;
+    ex:WorksIn ex:King_Abdullah_II_School_of_Engineering ;
+    ex:has_position1 "Secretary of Electrical Engineering Department" .
+
+ex:Ghandi_Rababa a ex:Staff ;
+    rdfs:label "Ghandi_Rababa" ;
+    ex:WorksIn ex:King_Abdullah_II_School_of_Engineering ;
+    ex:has_position1 "Lecturer" .
+
+ex:Hammam_Alakhras a ex:Staff ;
+    rdfs:label "Hammam_Alakhras" ;
+    ex:WorksIn ex:King_Hussein_School_of_Computing_Sciences ;
+    ex:has_position1 "Lab supervisor" .
+
+ex:Iyad_Alali a ex:Staff ;
+    rdfs:label "Iyad_Alali" ;
+    ex:WorksIn ex:King_Abdullah_II_School_of_Engineering ;
+    ex:has_position1 "Lecturer" .
+
+ex:Joud_Otey a ex:Staff ;
+    rdfs:label "Joud_Otey" ;
+    ex:WorksIn ex:King_Hussein_School_of_Computing_Sciences ;
+    ex:has_position1 "Lab Supervisor" .
+
+ex:Karmah-Alyousef a ex:Staff ;
+    rdfs:label "Karmah-Alyousef" ;
+    ex:WorksIn ex:King_Hussein_School_of_Computing_Sciences ;
+    ex:has_position1 "Lab supervisor" .
+
+ex:Layla_Malas a ex:Staff ;
+    rdfs:label "Layla_Malas" ;
+    ex:WorksIn ex:King_Talal_School_of_Business_Technology ;
+    ex:has_position1 "Lecturer" .
+
+ex:Leila_Rawashdeh a ex:Staff ;
+    rdfs:label "Leila_Rawashdeh" ;
+    ex:WorksIn ex:King_Talal_School_of_Business_Technology ;
+    ex:has_position1 "Business Lecturer and Study Abroad Coordinator" .
+
+ex:Manar_Abu_Hazeem a ex:Staff ;
+    rdfs:label "Manar_Abu_Hazeem" ;
+    ex:WorksIn <http://example.com/PSUT_Onto/King_Abdullah_I_School_of_Graduate_Studies_&_Scientific_Research> ;
+    ex:has_position1 "Secretary" .
+
+ex:Manar_Tadross a ex:Staff ;
+    rdfs:label "Manar_Tadross" ;
+    ex:WorksIn ex:King_Abdullah_II_School_of_Engineering ;
+    ex:has_position1 "Dean Secretary" .
+
+ex:Marah_Al-Khawaldeh a ex:Staff ;
+    rdfs:label "Marah_Al-Khawaldeh" ;
+    ex:WorksIn ex:King_Abdullah_II_School_of_Engineering ;
+    ex:has_position1 "Secretary of Communication Engineering Department" .
+
+ex:Mary_Alhelo a ex:Staff ;
+    rdfs:label "Mary_Alhelo" ;
+    ex:WorksIn ex:King_Talal_School_of_Business_Technology ;
+    ex:has_position1 "Secretary Deanship King Talal School of Business Technology" .
+
+ex:Maryam_AbuEid a ex:Staff ;
+    rdfs:label "Maryam_AbuEid" ;
+    ex:WorksIn ex:King_Abdullah_II_School_of_Engineering ;
+    ex:has_position1 "Lab Supervisor" .
+
+ex:Maysa_Al-Qaryoutee a ex:Staff ;
+    rdfs:label "Maysa_Al-Qaryoutee" ;
+    ex:WorksIn ex:King_Hussein_School_of_Computing_Sciences ;
+    ex:has_position1 "Secretary of King Hussien School for Computing Sciences" .
+
+ex:Mervat_Ismael a ex:Staff ;
+    rdfs:label "Mervat_Ismael" ;
+    ex:WorksIn ex:King_Abdullah_II_School_of_Engineering ;
+    ex:has_position1 "Secretary of Basic Science Department" .
+
+ex:Mervet_Al_Thaher a ex:Staff ;
+    rdfs:label "Mervet_Al_Thaher" ;
+    ex:WorksIn <http://example.com/PSUT_Onto/King_Abdullah_I_School_of_Graduate_Studies_&_Scientific_Research> ;
+    ex:has_position1 "Scientific Research Coordinator" .
+
+ex:Mohammad_Qasaymeh a ex:Staff ;
+    rdfs:label "Mohammad_Qasaymeh" ;
+    ex:WorksIn ex:King_Abdullah_II_School_of_Engineering ;
+    ex:has_position1 "SOC Lab Supervisor" .
+
+ex:Mr._Ahmad_Bani_Amer a ex:Staff ;
+    rdfs:label "Mr._Ahmad_Bani_Amer" ;
+    ex:WorksIn ex:King_Hussein_School_of_Computing_Sciences ;
+    ex:has_position1 "Lecturer" .
+
+ex:Mr._Alaa_Altarazi a ex:Staff ;
+    rdfs:label "Mr._Alaa_Altarazi" ;
+    ex:WorksIn ex:King_Hussein_School_of_Computing_Sciences ;
+    ex:has_position1 "Lecturer" .
+
+ex:Mr._Tariq_Farghal a ex:Staff ;
+    rdfs:label "Mr._Tariq_Farghal" ;
+    ex:WorksIn ex:King_Talal_School_of_Business_Technology ;
+    ex:has_position1 "Lecturer" .
+
+ex:Ms.Omaima_Ismail a ex:Staff ;
+    rdfs:label "Ms.Omaima_Ismail" ;
+    ex:WorksIn ex:King_Hussein_School_of_Computing_Sciences ;
+    ex:has_position1 "Lecturer" .
+
+ex:Ms._Al_Maha_Mohammed_Abu_Zuraiq a ex:Staff ;
+    rdfs:label "Ms._Al_Maha_Mohammed_Abu_Zuraiq" ;
+    ex:WorksIn ex:King_Hussein_School_of_Computing_Sciences ;
+    ex:has_position1 "Lecturer" .
+
+ex:Ms._Ayat_Droos a ex:Staff ;
+    rdfs:label "Ms._Ayat_Droos" ;
+    ex:WorksIn ex:King_Hussein_School_of_Computing_Sciences ;
+    ex:has_position1 "Lecturer" .
+
+ex:Ms._Rana_Maali a ex:Staff ;
+    rdfs:label "Ms._Rana_Maali" ;
+    ex:WorksIn ex:King_Hussein_School_of_Computing_Sciences ;
+    ex:has_position1 "Lecturer" .
+
+ex:Ms._Rosana_Marar a ex:Staff ;
+    rdfs:label "Ms._Rosana_Marar" ;
+    ex:WorksIn ex:King_Hussein_School_of_Computing_Sciences ;
+    ex:has_position1 "Lecturer" .
+
+ex:Ms._Wasan_Almaaitah a ex:Staff ;
+    rdfs:label "Ms._Wasan_Almaaitah" ;
+    ex:WorksIn ex:King_Hussein_School_of_Computing_Sciences ;
+    ex:has_position1 "Lecturer" .
+
+ex:Nariman_Ababneh a ex:Staff ;
+    rdfs:label "Nariman_Ababneh" ;
+    ex:WorksIn ex:King_Abdullah_II_School_of_Engineering ;
+    ex:has_position1 "Secretary of computer Engineering Department" .
+
+ex:Natali_Abdelrahim a ex:Staff ;
+    rdfs:label "Natali_Abdelrahim" ;
+    ex:WorksIn ex:King_Talal_School_of_Business_Technology ;
+    ex:has_position1 "Lecturer" .
+
+ex:Nesreen_AlKfouf a ex:Staff ;
+    rdfs:label "Nesreen_AlKfouf" ;
+    ex:WorksIn ex:King_Talal_School_of_Business_Technology ;
+    ex:has_position1 "Secretary Business Information Technology Department" .
+
+ex:Nisreen_Altaie a ex:Staff ;
+    rdfs:label "Nisreen_Altaie" ;
+    ex:WorksIn <http://example.com/PSUT_Onto/King_Abdullah_I_School_of_Graduate_Studies_&_Scientific_Research> ;
+    ex:has_position1 "Graduate Studies Coordinator" .
+
+ex:Ohood_Al-Qataa a ex:Staff ;
+    rdfs:label "Ohood_Al-Qataa" ;
+    ex:WorksIn ex:King_Hussein_School_of_Computing_Sciences ;
+    ex:has_position1 "Secretary of Computer Science Department" .
+
+ex:Ola_Almahroq a ex:Staff ;
+    rdfs:label "Ola_Almahroq" ;
+    ex:WorksIn ex:King_Talal_School_of_Business_Technology ;
+    ex:has_position1 "Secretary Coordination Unit for Service Course" .
+
+ex:Omar_Zayed a ex:Staff ;
+    rdfs:label "Omar_Zayed" ;
+    ex:WorksIn ex:King_Abdullah_II_School_of_Engineering ;
+    ex:has_position1 "Instructor" .
+
+ex:PEI-HUA_LIN a ex:Staff ;
+    rdfs:label "PEI-HUA_LIN" ;
+    ex:WorksIn ex:King_Talal_School_of_Business_Technology ;
+    ex:has_position1 "Lecturer" .
+
+ex:Prof.Anas_Abu_Taleb a ex:Staff ;
+    rdfs:label "Prof.Anas_Abu_Taleb" ;
+    ex:WorksIn ex:King_Hussein_School_of_Computing_Sciences ;
+    ex:has_position1 "Professor" ;
+    ex:has_position2 "Dean of King Abdullah I School of Graduate Studies & Scientific Research" .
+
+ex:Prof._Abdallah_Al_Zoubi a ex:Staff ;
+    rdfs:label "Prof._Abdallah_Al_Zoubi" ;
+    ex:WorksIn ex:King_Abdullah_II_School_of_Engineering ;
+    ex:has_position1 "Professor" .
+
+ex:Prof._Abdallah_Qusef a ex:Staff ;
+    rdfs:label "Prof._Abdallah_Qusef" ;
+    ex:WorksIn ex:King_Hussein_School_of_Computing_Sciences ;
+    ex:has_position1 "Professor" ;
+    ex:has_position2 "Head of Computer Science Department" .
+
+ex:Prof._Abdulhadi_Ramadan a ex:Staff ;
+    rdfs:label "Prof._Abdulhadi_Ramadan" ;
+    ex:WorksIn ex:King_Talal_School_of_Business_Technology ;
+    ex:has_position1 "Professor" .
+
+ex:Prof._Ahmad_A._Tawayha a ex:Staff ;
+    rdfs:label "Prof._Ahmad_A._Tawayha" ;
+    ex:WorksIn ex:King_Abdullah_II_School_of_Engineering ;
+    ex:has_position1 "Professor" .
+
+ex:Prof._Ahmad_Hiasat a ex:Staff ;
+    rdfs:label "Prof._Ahmad_Hiasat" ;
+    ex:WorksIn ex:King_Abdullah_II_School_of_Engineering ;
+    ex:has_position1 "Professor" .
+
+ex:Prof._Ali_Al-Haj a ex:Staff ;
+    rdfs:label "Prof._Ali_Al-Haj" ;
+    ex:WorksIn ex:King_Abdullah_II_School_of_Engineering ;
+    ex:has_position1 "Professor" .
+
+ex:Prof._Amjed_Al-Mousa a ex:Staff ;
+    rdfs:label "Prof._Amjed_Al-Mousa" ;
+    ex:WorksIn ex:King_Abdullah_II_School_of_Engineering ;
+    ex:has_position1 "Professor" .
+
+ex:Prof._Arafat_Awajan a ex:Staff ;
+    rdfs:label "Prof._Arafat_Awajan" ;
+    ex:WorksIn ex:King_Hussein_School_of_Computing_Sciences ;
+    ex:has_position1 "Professor" .
+
+ex:Prof._Ashraf_Ahmad a ex:Staff ;
+    rdfs:label "Prof._Ashraf_Ahmad" ;
+    ex:WorksIn ex:King_Hussein_School_of_Computing_Sciences ;
+    ex:has_position1 "Professor" .
+
+ex:Prof._Ashraf_Tahat a ex:Staff ;
+    rdfs:label "Prof._Ashraf_Tahat" ;
+    ex:WorksIn ex:King_Abdullah_II_School_of_Engineering ;
+    ex:has_position1 "Professor" .
+
+ex:Prof._Ayman_Faza a ex:Staff ;
+    rdfs:label "Prof._Ayman_Faza" ;
+    ex:WorksIn ex:King_Abdullah_II_School_of_Engineering ;
+    ex:has_position1 "Professor" ;
+    ex:has_position2 "Vice Dean of King Abdullah II School of Engineering" .
+
+ex:Prof._Ayman_Yasin a ex:Staff ;
+    rdfs:label "Prof._Ayman_Yasin" ;
+    ex:WorksIn ex:King_Talal_School_of_Business_Technology ;
+    ex:has_position1 "Professor" .
+
+ex:Prof._Baker_Al_Serhan a ex:Staff ;
+    rdfs:label "Prof._Baker_Al_Serhan" ;
+    ex:WorksIn ex:King_Talal_School_of_Business_Technology ;
+    ex:has_position1 "Professor" .
+
+ex:Prof._Belal_Sababha a ex:Staff ;
+    rdfs:label "Prof._Belal_Sababha" ;
+    ex:WorksIn ex:King_Abdullah_II_School_of_Engineering ;
+    ex:has_position1 "Professor" .
+
+ex:Prof._Emad_Eddien_Abdallah a ex:Staff ;
+    rdfs:label "Prof._Emad_Eddien_Abdallah" ;
+    ex:WorksIn ex:King_Hussein_School_of_Computing_Sciences ;
+    ex:has_position1 "Professor" .
+
+ex:Prof._Esam_AlQaralleh a ex:Staff ;
+    rdfs:label "Prof._Esam_AlQaralleh" ;
+    ex:WorksIn ex:King_Abdullah_II_School_of_Engineering ;
+    ex:has_position1 "Professor" .
+
+ex:Prof._Fadi_Qutaishat a ex:Staff ;
+    rdfs:label "Prof._Fadi_Qutaishat" ;
+    ex:WorksIn ex:King_Talal_School_of_Business_Technology ;
+    ex:has_position1 "Professor" .
+
+ex:Prof._Fadi_Shahroury a ex:Staff ;
+    rdfs:label "Prof._Fadi_Shahroury" ;
+    ex:WorksIn ex:King_Abdullah_II_School_of_Engineering ;
+    ex:has_position1 "Professor" .
+
+ex:Prof._Jaafer_AL-Saraireh a ex:Staff ;
+    rdfs:label "Prof._Jaafer_AL-Saraireh" ;
+    ex:WorksIn ex:King_Hussein_School_of_Computing_Sciences ;
+    ex:has_position1 "Professor" .
+
+ex:Prof._Khaldoun_Tarawneh a ex:Staff ;
+    rdfs:label "Prof._Khaldoun_Tarawneh" ;
+    ex:WorksIn ex:King_Abdullah_II_School_of_Engineering ;
+    ex:has_position1 "Professor" .
+
+ex:Prof._Mahmoud_DarAssi a ex:Staff ;
+    rdfs:label "Prof._Mahmoud_DarAssi" ;
+    ex:WorksIn ex:King_Abdullah_II_School_of_Engineering ;
+    ex:has_position1 "Professor" ;
+    ex:has_position2 "Head of Department of Basic Sciences" .
+
+ex:Prof._Mahmoud_Qudah a ex:Staff ;
+    rdfs:label "Prof._Mahmoud_Qudah" ;
+    ex:WorksIn ex:King_Talal_School_of_Business_Technology ;
+    ex:has_position1 "Professor" .
+
+ex:Prof._Mamoon_Ahmed_Altheeb a ex:Staff ;
+    rdfs:label "Prof._Mamoon_Ahmed_Altheeb" ;
+    ex:WorksIn ex:King_Abdullah_II_School_of_Engineering ;
+    ex:has_position1 "Professor" ;
+    ex:has_position2 "Director of El-Hassan Library" .
+
+ex:Prof._Mishiel_Suwaidan a ex:Staff ;
+    rdfs:label "Prof._Mishiel_Suwaidan" ;
+    ex:WorksIn ex:King_Talal_School_of_Business_Technology ;
+    ex:has_position1 "Professor" .
+
+ex:Prof._Modar_Abdullatif a ex:Staff ;
+    rdfs:label "Prof._Modar_Abdullatif" ;
+    ex:WorksIn ex:King_Talal_School_of_Business_Technology ;
+    ex:has_position1 "Professor" .
+
+ex:Prof._Mohammad_Al_Khasawneh a ex:Staff ;
+    rdfs:label "Prof._Mohammad_Al_Khasawneh" ;
+    ex:WorksIn ex:King_Talal_School_of_Business_Technology ;
+    ex:has_position1 "professor" .
+
+ex:Prof._Mohammad_Al_Nabhan a ex:Staff ;
+    rdfs:label "Prof._Mohammad_Al_Nabhan" ;
+    ex:WorksIn ex:King_Hussein_School_of_Computing_Sciences ;
+    ex:has_position1 "Professor" .
+
+ex:Prof._Mohammad_Azzeh a ex:Staff ;
+    rdfs:label "Prof._Mohammad_Azzeh" ;
+    ex:WorksIn ex:King_Hussein_School_of_Computing_Sciences ;
+    ex:has_position1 "Professor" ;
+    ex:has_position2 "Head of Data Science Department" .
+
+ex:Prof._Mohammad_J._Abdel-Rahman a ex:Staff ;
+    rdfs:label "Prof._Mohammad_J._Abdel-Rahman" ;
+    ex:WorksIn ex:King_Hussein_School_of_Computing_Sciences ;
+    ex:has_position1 "Professor" .
+
+ex:Prof._Mohammad_Sababheh a ex:Staff ;
+    rdfs:label "Prof._Mohammad_Sababheh" ;
+    ex:WorksIn ex:King_Abdullah_II_School_of_Engineering ;
+    ex:has_position1 "Professor" .
+
+ex:Prof._Mouhammd_Alkasassbeh a ex:Staff ;
+    rdfs:label "Prof._Mouhammd_Alkasassbeh" ;
+    ex:WorksIn ex:King_Hussein_School_of_Computing_Sciences ;
+    ex:has_position1 "Assistant to the President" ;
+    ex:has_position2 "Professor" .
+
+ex:Prof._Mustafa_Al-Fayoumi a ex:Staff ;
+    rdfs:label "Prof._Mustafa_Al-Fayoumi" ;
+    ex:WorksIn ex:King_Hussein_School_of_Computing_Sciences ;
+    ex:has_position1 "Professor" .
+
+ex:Prof._Nadia_Sweis a ex:Staff ;
+    rdfs:label "Prof._Nadia_Sweis" ;
+    ex:WorksIn ex:King_Talal_School_of_Business_Technology ;
+    ex:has_position1 "Professor" .
+
+ex:Prof._Omar_Bani_Ahmad a ex:Staff ;
+    rdfs:label "Prof._Omar_Bani_Ahmad" ;
+    ex:WorksIn ex:King_Abdullah_II_School_of_Engineering ;
+    ex:has_position1 "Professor" .
+
+ex:Prof._Osamah_Badarneh a ex:Staff ;
+    rdfs:label "Prof._Osamah_Badarneh" ;
+    ex:WorksIn ex:King_Abdullah_II_School_of_Engineering ;
+    ex:has_position1 "Professor" ;
+    ex:has_position2 "Vice President of Administrative Affairs" .
+
+ex:Prof._Rami_Salem a ex:Staff ;
+    rdfs:label "Prof._Rami_Salem" ;
+    ex:WorksIn ex:King_Talal_School_of_Business_Technology ;
+    ex:has_position1 "Professor" .
+
+ex:Prof._Ramzi_Saifan a ex:Staff ;
+    rdfs:label "Prof._Ramzi_Saifan" ;
+    ex:WorksIn ex:King_Abdullah_II_School_of_Engineering ;
+    ex:has_position1 "Professor" .
+
+ex:Prof._Rawan_Ghnemat a ex:Staff ;
+    rdfs:label "Prof._Rawan_Ghnemat" ;
+    ex:WorksIn ex:King_Hussein_School_of_Computing_Sciences ;
+    ex:has_position1 "Professor" .
+
+ex:Prof._Saleh_Abu-Soud a ex:Staff ;
+    rdfs:label "Prof._Saleh_Abu-Soud" ;
+    ex:WorksIn ex:King_Hussein_School_of_Computing_Sciences ;
+    ex:has_position1 "Professor" .
+
+ex:Prof._Samia_Bushnaq a ex:Staff ;
+    rdfs:label "Prof._Samia_Bushnaq" ;
+    ex:WorksIn ex:King_Abdullah_II_School_of_Engineering ;
+    ex:has_position1 "Professor" .
+
+ex:Prof._Saud_Althunibat a ex:Staff ;
+    rdfs:label "Prof._Saud_Althunibat" ;
+    ex:WorksIn ex:King_Abdullah_II_School_of_Engineering ;
+    ex:has_position1 "Professor" .
+
+ex:Prof._Shafig_Al-Haddad a ex:Staff ;
+    rdfs:label "Prof._Shafig_Al-Haddad" ;
+    ex:WorksIn ex:King_Talal_School_of_Business_Technology ;
+    ex:has_position1 "Professor" .
+
+ex:Prof._Walid_Salameh a ex:Staff ;
+    rdfs:label "Prof._Walid_Salameh" ;
+    ex:WorksIn ex:King_Hussein_School_of_Computing_Sciences ;
+    ex:has_position1 "Professor" .
+
+ex:Prof._Wejdan_Abu_Elhaija a ex:Staff ;
+    rdfs:label "Prof._Wejdan_Abu_Elhaija" ;
+    ex:WorksIn ex:King_Abdullah_II_School_of_Engineering ;
+    ex:has_position1 "Professor" ;
+    ex:has_position2 "University President" .
+
+ex:Rajaa_AL-Qderat a ex:Staff ;
+    rdfs:label "Rajaa_AL-Qderat" ;
+    ex:WorksIn ex:King_Abdullah_II_School_of_Engineering ;
+    ex:has_position1 "Lecturer" .
+
+ex:Rand_Badran a ex:Staff ;
+    rdfs:label "Rand_Badran" ;
+    ex:WorksIn ex:King_Talal_School_of_Business_Technology ;
+    ex:has_position1 "Lecturer" .
+
+ex:Rasha_Fakhri_Al-Aqrabawi a ex:Staff ;
+    rdfs:label "Rasha_Fakhri_Al-Aqrabawi" ;
+    ex:WorksIn ex:King_Hussein_School_of_Computing_Sciences ;
+    ex:has_position1 "Senior Specialist in Academic Quality Assurance and Development" .
+
+<http://example.com/PSUT_Onto/Saja_Alzu’bi> a ex:Staff ;
+    rdfs:label "Saja_Alzu’bi" ;
+    ex:WorksIn ex:King_Talal_School_of_Business_Technology ;
+    ex:has_position1 "Lecturer" .
+
+ex:Salahaldin_Abukhalaf a ex:Staff ;
+    rdfs:label "Salahaldin_Abukhalaf" ;
+    ex:WorksIn ex:King_Hussein_School_of_Computing_Sciences ;
+    ex:has_position1 "Lab Supervisor" .
+
+ex:Shahenaz_issa a ex:Staff ;
+    rdfs:label "Shahenaz_issa" ;
+    ex:WorksIn ex:King_Talal_School_of_Business_Technology ;
+    ex:has_position1 "Lecturer" .
+
+ex:Shereen_Ghabboun a ex:Staff ;
+    rdfs:label "Shereen_Ghabboun" ;
+    ex:WorksIn ex:King_Hussein_School_of_Computing_Sciences ;
+    ex:has_position1 "Secretary of Cyber Security ; Computer Graphics Departments" .
+
+ex:Shifa_Al-Qaimary a ex:Staff ;
+    rdfs:label "Shifa_Al-Qaimary" ;
+    ex:WorksIn ex:King_Talal_School_of_Business_Technology ;
+    ex:has_position1 "Secretary Business Administration Department" .
+
+ex:Tariq_Abdrabbo a ex:Staff ;
+    rdfs:label "Tariq_Abdrabbo" ;
+    ex:WorksIn ex:King_Talal_School_of_Business_Technology ;
+    ex:has_position1 "Lecturer" .
+
+ex:Tariq_Aldaraghmeh a ex:Staff ;
+    rdfs:label "Tariq_Aldaraghmeh" ;
+    ex:WorksIn ex:King_Abdullah_II_School_of_Engineering ;
+    ex:has_position1 "Instructor" .
+
+ex:Yousef_Abu_Hour a ex:Staff ;
+    rdfs:label "Yousef_Abu_Hour" ;
+    ex:WorksIn ex:King_Abdullah_II_School_of_Engineering ;
+    ex:has_position1 "Instructor" .
+
+ex:Zaineh_AlTal a ex:Staff ;
+    rdfs:label "Zaineh_AlTal" ;
+    ex:WorksIn ex:King_Talal_School_of_Business_Technology ;
+    ex:has_position1 "Lab Supervisor" .
+
+<http://example.com/PSUT_Onto/King_Abdullah_I_School_of_Graduate_Studies_&_Scientific_Research> a ex:School ;
+    rdfs:label "King Abdullah I School of Graduate Studies & Scientific Research" ;
+    ex:has_dean "Prof. Anas Abu Taleb" ;
+    ex:has_program "Doctorate of Philosophy in Computer Science",
+        "Executive Masters of Business Administration (EMBA)",
+        "Master's Degree in Business Analytics",
+        "Master's Degree in Business Entrepreneurship",
+        "Master's Degree in Computer Science",
+        "Master's Degree in Cyber Security",
+        "Master's Degree in Data Science",
+        "Master's Degree in E-Marketing and Social Media",
+        "Master's Degree in Engineering Management",
+        "Master's Degree in Enterprise Software Engineering  New",
+        "Master's Degree in Financial Technology and Accounting Analytics",
+        "Master's Degree in Health Information Technology",
+        "Master's Degree in Intelligent Systems Engineering",
+        "Master's Degree in Power Engineering & Sustainable Energy",
+        "Masters of Science in Technology Policy & Management" ;
+    ex:has_research_department "Data Science and Big Data",
+        "Intelligent Energy Systems",
+        "Intelligent Systems",
+        "NLP",
+        "Network Security",
+        "Security" ;
+    ex:has_url <https://psut.edu.jo/en/school/School_of_Graduate_Studies_Scientific_Research> .
+
+ex:King_Hussein_School_of_Computing_Sciences a ex:School ;
+    rdfs:label "King Hussein School of Computing Sciences" ;
+    ex:has_dean "Dr. Ahmad Altamimi" ;
+    ex:has_department "Computer Graphics and Animation Department",
+        "Computer Science Department",
+        "Cyber Security Department",
+        "Data Science Department",
+        "Software Engineering Department" ;
+    ex:has_program "Bachelor’s Degree in Computer Graphics and Animation",
+        "Bachelor’s Degree in Computer Science",
+        "Bachelor’s Degree in Cyber Security",
+        "Bachelor’s Degree in Data Science and Artificial Intelligence",
+        "Bachelor’s Degree in Software Engineering",
+        "Master's Degree in Computer Science",
+        "Master's Degree in Cyber Security",
+        "Master's Degree in Data Science",
+        "Master's Degree in Enterprise Software Engineering  New",
+        "Master's Degree in Health Information Technology" ;
+    ex:has_url <https://psut.edu.jo/en/school/school_of_computing_sciences> .
+
+ex:King_Talal_School_of_Business_Technology a ex:School ;
+    rdfs:label "King Talal School of Business Technology" ;
+    ex:has_dean "Dr. Adiy Tweissi" ;
+    ex:has_department "Accounting Department",
+        "Business Administration Department",
+        "Business Information Technology Department",
+        "Coordination Unit for Service Course",
+        "E-Marketing and Social Media Department" ;
+    ex:has_program "Bachelor of  E-Marketing and Social Media",
+        "Bachelor of Accounting",
+        "Bachelor of Business Administration",
+        "Bachelor of Business Information Technology",
+        "Executive Masters of Business Administration (EMBA)",
+        "Master's Degree in Business Analytics",
+        "Master's Degree in Business Entrepreneurship",
+        "Master's Degree in E-Marketing and Social Media",
+        "Master's Degree in Financial Technology and Accounting Analytics",
+        "Masters of Science in Technology Policy & Management" ;
+    ex:has_url <https://psut.edu.jo/en/school/King_business_technology> .
+
+ex:King_Abdullah_II_School_of_Engineering a ex:School ;
+    rdfs:label "King Abdullah II School of Engineering" ;
+    ex:has_dean "Dr. Osama Abu-Sharkh" ;
+    ex:has_department "Basic Sciences Department",
+        "Communications Engineering Department",
+        "Computer Engineering Department",
+        "Electrical Engineering Department" ;
+    ex:has_program "Bachelor Degree in Communications Engineering \\ Internet of Things",
+        "Bachelor Degree in Computer Engineering",
+        "Bachelor Degree in Electrical Power and Energy Engineering",
+        "Bachelor Degree in Electronics Engineering",
+        "Bachelor Degree in Networks and Information Security Engineering",
+        "Master's Degree in Engineering Management",
+        "Master's Degree in Intelligent Systems Engineering",
+        "Master's Degree in Power Engineering & Sustainable Energy" ;
+    ex:has_url <https://psut.edu.jo/en/school/School_of_Engineering> .
+
